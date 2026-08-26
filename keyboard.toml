@@ -66,12 +66,6 @@ cols = 7
 row_offset = 0
 col_offset = 0
 
-encoder_map = [
-    ["AudioVolUp", "AudioVolDown"],
-    ["AudioVolUp", "AudioVolDown"],
-    ["BrightnessUp", "BrightnessDown"],
-    ["BrightnessUp", "BrightnessDown"],
-]
 
 [split.central.matrix]
 matrix_type = "normal"
@@ -92,12 +86,6 @@ cols = 7
 row_offset = 0
 col_offset = 7
 
-encoder_map = [
-    ["MediaNextTrack", "MediaPrevTrack"],
-    ["MediaNextTrack", "MediaPrevTrack"],
-    ["MediaPlayPause", "Mute"],
-    ["MediaPlayPause", "Mute"],
-]
 
 [split.peripheral.matrix]
 matrix_type = "normal"
