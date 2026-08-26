@@ -45,7 +45,7 @@ keymap = [
     ],
 
     [
-        ["Escape",    "F1",   "F2",    "F3",    "F4",    "F5",      "No",              "No" ,            "F6",     "F7",    "F8",        "F9",      "F10"        "Backspace"],
+        ["Escape",    "F1",   "F2",    "F3",    "F4",    "F5",      "No",              "No" ,            "F6",     "F7",    "F8",        "F9",      "F10" ,       "Backspace"],
         ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
         ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
         ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
