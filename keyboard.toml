@@ -14,21 +14,6 @@ connection = "ble"
 enabled = true
 clear_storage = false
 
-[[input_device.encoder]]
-pin_a = "P0_10"      
-pin_b = "P0_09"      
-internal_pullup = true
-phase = "resolution"
-resolution = { detent = 30, pulse = 15 }
-reverse = false
-
-[[input_device.encoder]]
-pin_a = "P0_10"      
-pin_b = "P0_09"      
-internal_pullup = false
-phase = "resolution"
-resolution = { detent = 30, pulse = 15 }
-reverse = false
 
 
 [layout]
@@ -81,10 +66,25 @@ cols = 7
 row_offset = 0
 col_offset = 0
 
+encoder_map = [
+    ["AudioVolUp", "AudioVolDown"],
+    ["AudioVolUp", "AudioVolDown"],
+    ["BrightnessUp", "BrightnessDown"],
+    ["BrightnessUp", "BrightnessDown"],
+]
+
 [split.central.matrix]
 matrix_type = "normal"
 row_pins = ["P0_29", "P0_31", "P0_05", "P1_09", "P0_13"]
 col_pins = ["P1_11", "P1_10", "P0_03","P0_28", "P1_13","P0_02", "P0_24"]
+
+[[split.central.input_device.encoder]]
+pin_a = "P0_10"
+pin_b = "P0_09"
+internal_pullup = true
+phase = "resolution"
+resolution = { detent = 30, pulse = 15 }
+reverse = false
 
 [[split.peripheral]]
 rows = 5
@@ -92,10 +92,25 @@ cols = 7
 row_offset = 0
 col_offset = 7
 
+encoder_map = [
+    ["MediaNextTrack", "MediaPrevTrack"],
+    ["MediaNextTrack", "MediaPrevTrack"],
+    ["MediaPlayPause", "Mute"],
+    ["MediaPlayPause", "Mute"],
+]
+
 [split.peripheral.matrix]
 matrix_type = "normal"
 row_pins = ["P0_29", "P0_31", "P0_05", "P1_09", "P0_13"]
 col_pins = ["P1_11", "P1_10", "P0_03","P0_28", "P1_13","P0_02", "P0_24"]
+
+[[split.peripheral.input_device.encoder]]
+pin_a = "P0_10"
+pin_b = "P0_09"
+internal_pullup = true
+phase = "resolution"
+resolution = { detent = 30, pulse = 15 }
+reverse = false
 
 [ble]
 enabled = true
