@@ -17,7 +17,7 @@ clear_storage = false
 [[input_device.encoder]]
 pin_a = "P0_10"      
 pin_b = "P0_09"      
-internal_pullup = false
+internal_pullup = true
 phase = "resolution"
 resolution = { detent = 30, pulse = 15 }
 reverse = false
