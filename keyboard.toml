@@ -68,6 +68,12 @@ keymap = [
     ],
 ]
 
+encoder_map = [
+    [ ["AudioVolUp", "AudioVolDown"], ["MediaNextTrack", "MediaPrevTrack"] ],
+    [ ["AudioVolUp", "AudioVolDown"], ["MediaNextTrack", "MediaPrevTrack"] ],
+    [ ["BrightnessUp", "BrightnessDown"], ["MediaPlayPause", "Mute"] ],
+    [ ["BrightnessUp", "BrightnessDown"], ["MediaPlayPause", "Mute"] ],
+]
 
 [split.central]
 rows = 5
