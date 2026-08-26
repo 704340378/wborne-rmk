@@ -1,35 +1,113 @@
-# Documentation: https://rmk.rs/docs/configuration.html
 [keyboard]
-name = "RMK Keyboard"
-product_name = "RMK Keyboard"
-vendor_id = 0x4c4b
-product_id = 0x4643
-manufacturer = "RMK"
-chip = "rp2040"
+name = "BORNE RMK Keyboard"
+product_name = "BORNE-RMK"
+vendor_id = 0x45D4
+product_id = 0x0058
+manufacturer = "DH747"
+chip = "nrf52840"
+usb_enable = true
 
-[matrix]
-# Row and col pins are mandatory
-row_pins = ["PIN_6", "PIN_7", "PIN_8", "PIN_9"]
-col_pins = ["PIN_19", "PIN_20", "PIN_21"]
+[split]
+connection = "ble"
 
-# RMK uses col2row as the default matrix diode direction, if you want to use a row2col matrix, add `row2col = true`
-# row2col = true
+[storage]
+enabled = true
+clear_storage = false
+
+[[input_device.encoder]]
+pin_a = "P0_10"      
+pin_b = "P0_09"      
+internal_pullup = false
+phase = "resolution"
+resolution = { detent = 30, pulse = 15 }
+reverse = false
+
+[[input_device.encoder]]
+pin_a = "P0_10"      
+pin_b = "P0_09"      
+internal_pullup = false
+phase = "resolution"
+resolution = { detent = 30, pulse = 15 }
+reverse = false
+
 
 [layout]
-rows = 4
-cols = 3
-layers = 2
+rows = 5
+cols = 14
+layers = 4
 keymap = [
     [
-        ["A", "B", "C"],
-        ["Kc1", "Kc2", "Kc3"],
-        ["LCtrl", "MO(1)", "LShift"],
-        ["OSL(1)", "LT(2, Kc9)", "LM(1, LShift | LGui)"]
+        ["Escape",    "Kc1",  "Kc2",    "Kc3",   "Kc4",   "Kc5",     "No",              "No" ,            "Kc6",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
+        ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
+        ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
+        ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],    
+    ],
+
+    [
+        ["Escape",    "F1",   "F2",    "F3",    "F4",    "F5",      "No",              "No" ,            "F6",     "F7",    "F8",        "F9",      "F10"        "Backspace"],
+        ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
+        ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
+        ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],     
+    ],
+
+    [
+        ["Escape",    "User0","User1", "User2", "User3", "User4",      "No",              "No" ,           "User5",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
+        ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
+        ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
+        ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],    
     ],
     [
-        ["_", "TT(1)", "TG(2)"],
-        ["_", "_", "_"],
-        ["_", "_", "_"],
-        ["_", "_", "_"]
+        ["Escape",    "User0","User1", "User2", "User3", "User4",      "No",              "No" ,           "User5",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
+        ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
+        ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
+        ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],    
     ],
 ]
+
+
+[split.central]
+rows = 5
+cols = 7
+row_offset = 0
+col_offset = 0
+
+[split.central.matrix]
+matrix_type = "normal"
+row_pins = ["P0_29", "P0_31", "P0_05", "P1_09", "P0_13"]
+col_pins = ["P1_11", "P1_10", "P0_03","P0_28", "P1_13","P0_02", "P0_24"]
+
+[[split.peripheral]]
+rows = 5
+cols = 7
+row_offset = 0
+col_offset = 7
+
+[split.peripheral.matrix]
+matrix_type = "normal"
+row_pins = ["P0_29", "P0_31", "P0_05", "P1_09", "P0_13"]
+col_pins = ["P1_11", "P1_10", "P0_03","P0_28", "P1_13","P0_02", "P0_24"]
+
+[ble]
+enabled = true
+battery_adc_pin = "vddh"
+
+[led]
+[[led.indicators]]
+id = 0
+pin = "P0_00"
+low_active = false   # 高电平点亮
+
+
+
+[host]
+vial_enabled = true
+unlock_keys = [[0, 0], [0, 1]]
+
+[aliases]
+my_cut = "WM(X, LCtrl)"
+my_copy = "WM(C, LCtrl)"
+my_paste = "WM(V, LCtrl)"
