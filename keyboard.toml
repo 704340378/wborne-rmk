@@ -14,50 +14,46 @@ connection = "ble"
 enabled = true
 clear_storage = false
 
-
-
 [layout]
 rows = 5
 cols = 14
-layers = 4
-keymap = [
+
+[keymap.layers]
+keys = [
     [
         ["Escape",    "Kc1",  "Kc2",    "Kc3",   "Kc4",   "Kc5",     "No",              "No" ,            "Kc6",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
         ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
         ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
         ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
-        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],    
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],
     ],
-
     [
         ["Escape",    "F1",   "F2",    "F3",    "F4",    "F5",      "No",              "No" ,            "F6",     "F7",    "F8",        "F9",      "F10" ,       "Backspace"],
         ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
         ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
         ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
-        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],     
-    ],
-
-    [
-        ["Escape",    "User0","User1", "User2", "User3", "User4",      "No",              "No" ,           "User5",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
-        ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
-        ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
-        ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
-        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],    
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],
     ],
     [
         ["Escape",    "User0","User1", "User2", "User3", "User4",      "No",              "No" ,           "User5",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
         ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
         ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
         ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
-        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],    
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],
+    ],
+    [
+        ["Escape",    "User0","User1", "User2", "User3", "User4",      "No",              "No" ,           "User5",   "Kc7",   "Kc8",      "Kc9",     "Kc0",       "Backspace"],
+        ["Tab",       "Q",    "W",      "E",     "R",     "T",       "AudioMute",       "MediaPlayPause", "Y",     "U",     "I",         "O",      "P" ,        "Backslash"],
+        ["CapsLock",  "A",    "S",      "D",     "F",     "G",       "Up",              "Left",           "H",     "J",     "K",         "L",      "Semicolon", "Quote"],
+        ["LShift",    "Z",    "X",      "C",     "V",     "B",       "Down",            "Right",          "N",     "M",     "Comma",     "Dot",     "Slash"   , "Delete" ],
+        [ "No" ,      "No" ,   "No" ,   "LCtrl",  "MO(1)", "Space",  "No" ,             "No" ,            "Enter", "MO(2)", "RGui",      "No" ,    "No" ,      "No"  ],
     ],
 ]
-
-encoder_map = [
+encoders = [
     [ ["AudioVolUp", "AudioVolDown"], ["MediaNextTrack", "MediaPrevTrack"] ],
     [ ["AudioVolUp", "AudioVolDown"], ["MediaNextTrack", "MediaPrevTrack"] ],
-    [ ["BrightnessUp", "BrightnessDown"], ["MediaPlayPause", "Mute"] ],
-    [ ["BrightnessUp", "BrightnessDown"], ["MediaPlayPause", "Mute"] ],
+    [ ["BrightnessUp", "BrightnessDown"], ["MediaPlayPause", "AudioMute"] ],
+    [ ["BrightnessUp", "BrightnessDown"], ["MediaPlayPause", "AudioMute"] ],
 ]
 
 [split.central]
@@ -66,11 +62,10 @@ cols = 7
 row_offset = 0
 col_offset = 0
 
-
 [split.central.matrix]
 matrix_type = "normal"
 row_pins = ["P0_29", "P0_31", "P0_05", "P1_09", "P0_13"]
-col_pins = ["P1_11", "P1_10", "P0_03","P0_28", "P1_13","P0_02", "P0_24"]
+col_pins = ["P1_11", "P1_10", "P0_03", "P0_28", "P1_13", "P0_02", "P0_24"]
 
 [[split.central.input_device.encoder]]
 pin_a = "P0_10"
@@ -86,11 +81,10 @@ cols = 7
 row_offset = 0
 col_offset = 7
 
-
 [split.peripheral.matrix]
 matrix_type = "normal"
 row_pins = ["P0_29", "P0_31", "P0_05", "P1_09", "P0_13"]
-col_pins = ["P1_11", "P1_10", "P0_03","P0_28", "P1_13","P0_02", "P0_24"]
+col_pins = ["P1_11", "P1_10", "P0_03", "P0_28", "P1_13", "P0_02", "P0_24"]
 
 [[split.peripheral.input_device.encoder]]
 pin_a = "P0_10"
@@ -108,9 +102,7 @@ battery_adc_pin = "vddh"
 [[led.indicators]]
 id = 0
 pin = "P0_00"
-low_active = false   # 高电平点亮
-
-
+low_active = false
 
 [host]
 vial_enabled = true
